@@ -1,0 +1,33 @@
+body {
+    background-color: #121212;
+}
+
+#canvas {
+    position: absolute;
+    top: 0px;
+    left: 0;
+    height: 100%;
+    width: 100%;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+.clickable:hover {
+    cursor: pointer;
+}
+
+#title {
+    color: white;
+}
+
+.centre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left {
+    padding-left: 15px;
+}
